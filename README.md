@@ -4,13 +4,13 @@ I make automation programs, roblox related shit & general windows tools that hel
 
 ### Windows apps
 
-**[Licompress](https://github.com/jestermaxdelta/licompress)** · [Download](https://github.com/jestermaxdelta/licompress/releases/download/v0.1.0/Compurr-0.1.0-windows-x64.zip)<br>
+**[Licompress](https://github.com/jestermaxdelta/licompress)** · [Download](https://github.com/jestermaxdelta/licompress/releases/download/v0.2.0/Compurr-0.2.0-windows-x64.zip)<br>
 A file compression app built in Rust. It works like ZIP, but files come out smaller. 212 MB became **45 MB**, and the Windows ZIP was 68 MB.
 
 **[Kiln](https://github.com/jestermaxdelta/kiln-windows-optimizer)** · [Download](https://github.com/jestermaxdelta/kiln-windows-optimizer/releases/download/v2.3.1/Kiln-2.3.1-win-x64.zip)<br>
 Windows optimization software, better than many paid options on the market.
 
-**[Hyper-V Off Tool](https://github.com/jestermaxdelta/hyper-v-off-tool)** · [Download](https://github.com/jestermaxdelta/hyper-v-off-tool/releases/download/v1.0.2/HyperV-Off-Tool-v1.0.2.zip)<br>
+**[Hyper-V Off Tool](https://github.com/jestermaxdelta/hyper-v-off-tool)** · [Download](https://github.com/jestermaxdelta/hyper-v-off-tool/releases/download/v1.1.0/HyperV-Off-Tool-v1.1.0.zip)<br>
 Turns off Hyper-V, a part of Windows that can stop VirtualBox and VMware from working. It makes Windows less secure and removes your PIN, so read its page first.
 
 ### Roblox tools
